@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "sku": "CAF-500",
+      "name": "Coffee 500g",
+      "onHand": 420,
+      "demandPerDay": 20,
+      "demandStdPerDay": 6,
+      "leadTimeDays": 7,
+      "unitCost": 18.5,
+      "orderCost": 60
+    },
+    {
+      "sku": "ARR-5K",
+      "name": "Rice 5kg",
+      "onHand": 180,
+      "demandPerDay": 20,
+      "demandStdPerDay": 5,
+      "leadTimeDays": 5,
+      "unitCost": 24.0,
+      "orderCost": 60
+    },
+    {
+      "sku": "AZE-750",
+      "name": "Olive oil 750ml",
+      "onHand": 320,
+      "demandPerDay": 5,
+      "demandStdPerDay": 2,
+      "leadTimeDays": 14,
+      "unitCost": 42.0,
+      "orderCost": 80
+    },
+    {
+      "sku": "MAC-500",
+      "name": "Pasta 500g",
+      "onHand": 560,
+      "demandPerDay": 40,
+      "demandStdPerDay": 10,
+      "leadTimeDays": 6,
+      "unitCost": 6.2,
+      "orderCost": 45
+    },
+    {
+      "sku": "FEI-1K",
+      "name": "Beans 1kg",
+      "onHand": 150,
+      "demandPerDay": 30,
+      "demandStdPerDay": 9,
+      "leadTimeDays": 8,
+      "unitCost": 9.8,
+      "orderCost": 45
+    },
+    {
+      "sku": "ACU-1K",
+      "name": "Sugar 1kg",
+      "onHand": 760,
+      "demandPerDay": 20,
+      "demandStdPerDay": 4,
+      "leadTimeDays": 4,
+      "unitCost": 5.4,
+      "orderCost": 40
+    },
+    {
+      "sku": "FAR-1K",
+      "name": "Flour 1kg",
+      "onHand": 240,
+      "demandPerDay": 20,
+      "demandStdPerDay": 7,
+      "leadTimeDays": 6,
+      "unitCost": 4.9,
+      "orderCost": 40
+    },
+    {
+      "sku": "CHA-20",
+      "name": "Tea box 20",
+      "onHand": 450,
+      "demandPerDay": 5,
+      "demandStdPerDay": 1.5,
+      "leadTimeDays": 21,
+      "unitCost": 11.0,
+      "orderCost": 70
+    }
+  ]
+}
